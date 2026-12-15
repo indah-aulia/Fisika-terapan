@@ -6,8 +6,8 @@ Topik Mekanika Fluida: **Analisis Variasi Ketinggian, Temperatur, dan Massa Jeni
 
 ## Tim Penyusun
 
-* **Muhammad Iqbal Pratama** — NRP `2042261011` (`2042261011@student.its.ac.id`)
-* **Indah Tri Aulia Zahra** — NRP `2042261054` (`2042261054@student.its.ac.id`)
+* **Muhammad Iqbal Pratama** — NRP 2042261011 (2042261011@student.its.ac.id)
+* **Indah Tri Aulia Zahra** — NRP 2042261054 (2042261054@student.its.ac.id)
 * **Ahmad Radhy, S.Si., M.Si** — Dosen Pengampu
 
 **Departemen Teknik Instrumentasi**  
