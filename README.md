@@ -1,0 +1,20 @@
+# Analisis Variasi Ketinggian, Temperatur, dan Massa Jenis Fluida terhadap Tekanan Hidrostatik dalam Sistem Pengukuran Level Tangki
+
+Repository ini berisi dokumen makalah ilmiah (format IEEE), skrip simulasi numerik berbasis **Python**, serta skrip visualisasi grafik berbasis **Gnuplot** untuk tugas materi mekanika fluida pada mata kuliah **Fisika Terapan**.
+
+## Tim Penyusun
+
+* **Muhammad Iqbal Pratama** — NRP `2042261011` (`2042261011@student.its.ac.id`)
+* **Indah Tri Aulia Zahra** — NRP `2042261054` (`2042261054@student.its.ac.id`)
+* **Ahmad Radhy, S.Si., M.Si** — Dosen Pengampu
+
+**Departemen Teknik Instrumentasi**  
+Fakultas Vokasi, Institut Teknologi Sepuluh Nopember (ITS)  
+Surabaya, Indonesia
+
+---
+
+## Deskripsi Penelitian
+
+Sensor tekanan hidrostatik yang dipasang di dasar tangki mengonversi tekanan terukur menjadi ketinggian fluida menggunakan hubungan P=ρgh dengan asumsi massa jenis fluida ρ bernilai konstan. Namun, perubahan temperatur fluida menyebabkan ekspansi termal yang menurunkan massa jenis, sementara aliran keluar melalui pipa dasar mengubah sebagian tekanan statis menjadi tekanan dinamis sesuai persamaan Bernoulli.
+Paper ini memverifikasi **100 kombinasi parameter** 5 massa jenis awal, 5 variasi ketinggian fluida, dan 4 variasi temperatur untuk mengevaluasi distribusi tekanan statis dan dinamis serta mengkuantifikasi galat pembacaan level pada sensor yang dikalibrasi pada kondisi acuan T0 = 20°C.
