@@ -1,6 +1,8 @@
-# Analisis Variasi Ketinggian, Temperatur, dan Massa Jenis Fluida terhadap Tekanan Hidrostatik dalam Sistem Pengukuran Level Tangki
 
-Repository ini berisi dokumen makalah ilmiah (format IEEE), skrip simulasi numerik berbasis **Python**, serta skrip visualisasi grafik berbasis **Gnuplot** untuk tugas materi mekanika fluida pada mata kuliah **Fisika Terapan**.
+
+Repository ini berisi dokumen makalah ilmiah (format IEEE), skrip simulasi numerik berbasis **Python**, skrip visualisasi grafik berbasis **Gnuplot**, serta skrip validasi silang berbasis **MATLAB** untuk tugas materi dinamika rotasi dan materi mekanika fluida pada mata kuliah **Fisika Terapan**.
+Topik Dinamika Rotasi: **Analisis Dinamika Rotasi dan Simulasi Transien Start-Up pada Sistem Belt Conveyor dengan Variasi Beban dan Sudut Kemiringan**.
+Topik Mekanika Fluida: **Analisis Variasi Ketinggian, Temperatur, dan Massa Jenis Fluida terhadap Tekanan Hidrostatik dalam Sistem Pengukuran Level Tangki**.
 
 ## Tim Penyusun
 
